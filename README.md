@@ -12,19 +12,18 @@ Equitable access to public sports infrastructure directly impacts public health,
 **Core Questions Answered:**
 1. Which *comunas* and *corregimientos* suffer the steepest deficit in sports facilities per 10,000 inhabitants?
 2. How does the city-wide mean compare against the median when accounting for high-concentration sports complexes?
-3. How are different facility types (multi-purpose courts, swimming pools, outdoor gyms) distributed across urban and rural territories?
+3. How are different facility types (recreational parks, sports centers, multi-purpose courts) distributed across urban and rural territories?
 
 ---
 
 ## 🔍 Key Findings
-- **Territorial Coverage Gap:** High disparity between top-served districts (**Comuna [Top #]** with **[X.XX]** facilities per 10k residents) and underserved high-density districts (**Comuna [Bottom #]** with **[X.XX]** per 10k residents), falling well below the municipal median.
-- **Urban vs. Rural Distribution:** Urban *comunas* concentrate **[X%]** of total facilities, whereas rural *corregimientos* show **[higher/lower per-capita coverage — verify in resumen_urbano_rural.csv]**.
-- **Infrastructure Mix:** Neighborhood multi-purpose courts (*canchas múltiples*) represent **[X%]** of registered installations, while specialized aquatic and athletic facilities remain centralized.
+- **9.5x Territorial Coverage Gap:** **Comuna 7** leads urban access with **6.11 facilities per 10,000 residents** (12.37 installations per 10k), whereas **Comuna 3** (**0.64**) and **Comuna 22** (**0.79**) show the lowest per-capita availability—well below the urban median of **2.20 facilities per 10,000 residents** (mean: **2.41**).
+- **Urban vs. Rural Trade-off:** Urban *comunas* concentrate **95.95% of all facilities (592)** and **98.42% of individual sports installations (1,432)**, averaging **2.42 installations per facility**. In contrast, rural *corregimientos* hold **4.05% of facilities (25)** with simpler infrastructure (**0.92 installations per facility**), yet achieve a higher per-capita rate (**6.82 vs. 2.44 per 10k residents**) due to lower population density, led by **Navarro (25.71)** and **La Leonera (23.92)**.
+- **Infrastructure Mix:** Four categories account for **76.3% of all registered venues**—Recreational Parks (**25.3%**), Sports Centers / *Polideportivos* (**19.1%**), Multi-Purpose Courts (**16.7%**), and Single Courts (**15.2%**)—while High-Performance Centers represent only **0.8%**.
 
 ---
 
-## 📊 Visualizations & Interactive Dashboard
-- **Interactive Dashboard:** *(Agrega aquí el enlace público de Looker Studio / Power BI cuando lo publiques, o borra esta línea mientras tanto)*
+## 📊 Visualizations
 
 ### Spatial Coverage Rate per 10,000 Inhabitants
 ![Cali Sports Coverage Map](assets/mapa_escenarios_por_10k.png)
@@ -79,6 +78,11 @@ pip install -r requirements.txt
 python src/etl_pipeline.py
 ```
 
+---
+
+## 👤 Author
+**Santiago Andrés García Sánchez** — Data Engineering Student & Junior Data Analyst  
+[LinkedIn](https://linkedin.com/in/santiago-garcia-sanchez) • [GitHub](https://github.com/Sant1833)
 ---
 
 ## 👤 Author
