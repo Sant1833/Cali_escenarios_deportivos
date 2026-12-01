@@ -84,7 +84,3 @@ python src/etl_pipeline.py
 **Santiago Andrés García Sánchez** — Data Engineering Student & Junior Data Analyst  
 [LinkedIn](https://linkedin.com/in/santiago-garcia-sanchez) • [GitHub](https://github.com/Sant1833)
 ---
-
-## 👤 Author
-**Santiago Andrés García Sánchez** — Data Engineering Student & Junior Data Analyst  
-[LinkedIn](https://linkedin.com/in/santiago-garcia-sanchez) • [GitHub](https://github.com/Sant1833)
