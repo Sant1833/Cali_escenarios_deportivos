@@ -23,7 +23,8 @@ Equitable access to public sports infrastructure directly impacts public health,
 
 ---
 
-## 📊 Visualizations
+## 📊 Visualizations & Interactive Dashboard
+- **Live Interactive Dashboard:** [Explore the Cali Sports Coverage Dashboard (Looker Studio)](https://datastudio.google.com/reporting/1cda7598-75a9-4796-b2b1-4dbefed3c6cf)
 
 ### Spatial Coverage Rate per 10,000 Inhabitants
 ![Cali Sports Coverage Map](assets/mapa_escenarios_por_10k.png)
